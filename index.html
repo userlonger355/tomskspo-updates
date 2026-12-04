@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обновления · Дневник Сетевой город</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; background: #0b1412; color: #edf6f1; }
+    main { max-width: 34rem; margin: 14vh auto; padding: 1.75rem; }
+    h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.07; }
+    a { color: #a9dfca; }
+    .download { display: inline-block; background: #a9dfca; color: #15372b; font-weight: 650; text-decoration: none; padding: .75rem 1.4rem; border-radius: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Дневник Сетевой город</h1>
+    <p>Обновление для Android · <span id="version">0.72-rc44</span></p>
+    <a class="download" href="https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/TomskSPO-72.apk">Скачать APK</a>
+    <p><a href="https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/">Проверить версию в канале обновлений</a></p>
+  </main>
+  <script type="module">
+    const channel = new URL('https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/');
+    try {
+      const response = await fetch(new URL('latest.json', channel), { credentials: 'omit', cache: 'no-cache' });
+      if (response.ok) {
+        const release = await response.json();
+        if (release.package === 'ru.tomsk.spodiary.next' && Number.isSafeInteger(release.versionCode)
+            && release.versionCode >= 72 && typeof release.versionName === 'string' && release.versionName) {
+          document.querySelector('.download').href = new URL('TomskSPO-' + release.versionCode + '.apk', channel).href;
+          document.querySelector('#version').textContent = release.versionName;
+        }
+      }
+    } catch { /* The HTML includes a verified release for offline or restricted browsers. */ }
+  </script>
+</body>
+</html>
