@@ -15,8 +15,8 @@
 <body>
   <main>
     <h1>Дневник Сетевой город</h1>
-    <p>Обновление для Android · <span id="version">0.73-rc45</span></p>
-    <a class="download" href="https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/TomskSPO-73.apk">Скачать APK</a>
+    <p>Обновление для Android · <span id="version">0.74-rc46</span></p>
+    <a class="download" href="https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/TomskSPO-74.apk">Скачать APK</a>
     <p><a href="https://tomskspo-apk-updates.goofypapaya4.chatgpt.site/">Проверить версию в канале обновлений</a></p>
   </main>
   <script type="module">
@@ -26,7 +26,7 @@
       if (response.ok) {
         const release = await response.json();
         if (release.package === 'ru.tomsk.spodiary.next' && Number.isSafeInteger(release.versionCode)
-            && release.versionCode >= 73 && typeof release.versionName === 'string' && release.versionName) {
+            && release.versionCode >= 74 && typeof release.versionName === 'string' && release.versionName) {
           document.querySelector('.download').href = new URL('TomskSPO-' + release.versionCode + '.apk', channel).href;
           document.querySelector('#version').textContent = release.versionName;
         }
