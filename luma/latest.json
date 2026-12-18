@@ -1,20 +1,21 @@
 {
   "package": "io.luma.mobile",
-  "code": 10,
-  "version": "1.9",
-  "size": 27197245,
-  "sha256": "9916afd09f1655e47f17ea32cdbb3c99d01c9ffba7db805489ad43b4f08c10cf",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.9",
+  "code": 11,
+  "version": "1.10",
+  "size": 27209533,
+  "sha256": "3024c8805912a0e9b1964a3aff3e1e646afd39b452fe54b503b8fe78dd9fdf3b",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.10",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/528c7e8cbe3a360816bda7c2e0035d6ddf943a29/luma/1.9/Luma-1.9-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/528c7e8cbe3a360816bda7c2e0035d6ddf943a29/luma/1.9/Luma-1.9-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/528c7e8cbe3a360816bda7c2e0035d6ddf943a29/luma/1.9/Luma-1.9-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/528c7e8cbe3a360816bda7c2e0035d6ddf943a29/luma/1.9/Luma-1.9-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/528c7e8cbe3a360816bda7c2e0035d6ddf943a29/luma/1.9/Luma-1.9-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/9eea5d9d4bdd351e6e2fbfe9be557b7c5c17c5a4/luma/1.10/Luma-1.10-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/9eea5d9d4bdd351e6e2fbfe9be557b7c5c17c5a4/luma/1.10/Luma-1.10-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/9eea5d9d4bdd351e6e2fbfe9be557b7c5c17c5a4/luma/1.10/Luma-1.10-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/9eea5d9d4bdd351e6e2fbfe9be557b7c5c17c5a4/luma/1.10/Luma-1.10-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/9eea5d9d4bdd351e6e2fbfe9be557b7c5c17c5a4/luma/1.10/Luma-1.10-arm64.apk.part05"
   ],
   "changes": [
-    "Удержание плитки VPN в шторке открывает Luma. Короткое нажатие по-прежнему переключает VPN.",
-    "На главной стекло панели использует отдельный фон. При прокрутке список не обрабатывается шейдером панели.",
-    "Проверка пинга обновляет отдельные строки серверов. Снижена нагрузка от фоновой анимации."
+    "Стекло на главной снова преломляет список серверов.",
+    "Вкладки плавно сменяют друг друга, как в Glasmio.",
+    "Можно изменить порядок вкладок и поставить кнопку VPN слева или справа.",
+    "Кнопка VPN плавно появляется и скрывается."
   ]
 }
