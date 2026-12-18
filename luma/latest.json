@@ -1,21 +1,21 @@
 {
   "package": "io.luma.mobile",
-  "version": "0.2",
-  "versionName": "0.2c",
-  "code": 17,
-  "size": 27340605,
-  "sha256": "c584432537d9041c57790bcc0ccb5d095c0d7073a2e49409f1f30c6fcca1cbc4",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.2c",
+  "version": "0.1",
+  "versionName": "0.1a",
+  "code": 18,
+  "size": 27348797,
+  "sha256": "5c670af931ada4d4330394d100cd5d98caac73b820572363f52a4cb3d00afe8d",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.1a/build18",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/0b18cd3f471b5bffb4a5ddfbe1c1767b7439995c/luma/0.1a/build18/Luma-0.1a-18-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/0b18cd3f471b5bffb4a5ddfbe1c1767b7439995c/luma/0.1a/build18/Luma-0.1a-18-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/0b18cd3f471b5bffb4a5ddfbe1c1767b7439995c/luma/0.1a/build18/Luma-0.1a-18-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/0b18cd3f471b5bffb4a5ddfbe1c1767b7439995c/luma/0.1a/build18/Luma-0.1a-18-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/0b18cd3f471b5bffb4a5ddfbe1c1767b7439995c/luma/0.1a/build18/Luma-0.1a-18-arm64.apk.part05"
   ],
   "changes": [
-    "При включённом VPN запросы профиля идут через выбранный сервер. Это можно изменить в настройках соединения.",
-    "При ошибке 403 видны этап входа и маршрут запроса.",
-    "Восстановлен значок профиля."
+    "Виброотклик с тремя уровнями, отключением и кнопкой проверки в настройках.",
+    "Верхняя стеклянная панель на всех вкладках. Нажмите на заголовок, чтобы вернуться в начало.",
+    "Размытие сверху можно отключить. Это сборка 18, она устанавливается поверх 0.2c."
   ]
 }
