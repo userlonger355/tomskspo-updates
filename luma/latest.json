@@ -1,19 +1,20 @@
 {
   "package": "io.luma.mobile",
-  "code": 12,
-  "version": "1.11",
-  "size": 27213629,
-  "sha256": "da0f7dbfecd443d83d1d087945fc30d2d58f844e25160c49b4a0a6d19aea754c",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.11",
+  "code": 13,
+  "version": "1.12",
+  "size": 27217725,
+  "sha256": "01c5be590cefa2dd0b6572b4e5290be8fa221928e570348935a441f71f1efb89",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.12",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/bfb325a522c74cd67bd17e6904ab1cfff9a01fd4/luma/1.11/Luma-1.11-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/bfb325a522c74cd67bd17e6904ab1cfff9a01fd4/luma/1.11/Luma-1.11-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/bfb325a522c74cd67bd17e6904ab1cfff9a01fd4/luma/1.11/Luma-1.11-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/bfb325a522c74cd67bd17e6904ab1cfff9a01fd4/luma/1.11/Luma-1.11-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/bfb325a522c74cd67bd17e6904ab1cfff9a01fd4/luma/1.11/Luma-1.11-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part05"
   ],
   "changes": [
-    "В уведомлении VPN рядом с «Отключить» появилась кнопка «Пинг». Результат виден прямо в шторке.",
-    "Копируйте ссылку подписки или сервера рядом с QR и из окна QR-кода. Для профилей без ссылки копируется JSON."
+    "В уведомлении VPN видны подключённый сервер и пинг. По умолчанию пинг обновляется раз в минуту.",
+    "В настройках пинга можно выбрать интервал от 10 секунд до 5 минут или отключить автопинг.",
+    "На главной рядом с Luma появилась версия. Ползунок «Прозрачность стекла» теперь увеличивает прозрачность при движении вправо."
   ]
 }
