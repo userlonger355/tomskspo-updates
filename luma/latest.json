@@ -1,21 +1,21 @@
 {
   "package": "io.luma.mobile",
   "version": "0.2",
-  "versionName": "0.2b",
-  "code": 16,
-  "size": 27238205,
-  "sha256": "e957ddfe6e847f94787643c8018dbea039eae291448f088747b826ce86bcdaa7",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.2b",
+  "versionName": "0.2c",
+  "code": 17,
+  "size": 27340605,
+  "sha256": "c584432537d9041c57790bcc0ccb5d095c0d7073a2e49409f1f30c6fcca1cbc4",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.2c",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/6bf69ee3bbbde87f4ec93a95d686d1799bbeeec1/luma/0.2c/Luma-0.2c-arm64.apk.part05"
   ],
   "changes": [
-    "Вход через Telegram открывается без предварительного запроса статуса.",
-    "При сбое сети поле для кода остаётся доступным. Загрузку профиля можно повторить без нового входа.",
-    "Более точные сообщения об ошибках сети и сервера."
+    "При включённом VPN запросы профиля идут через выбранный сервер. Это можно изменить в настройках соединения.",
+    "При ошибке 403 видны этап входа и маршрут запроса.",
+    "Восстановлен значок профиля."
   ]
 }
