@@ -1,7 +1,21 @@
 {
   "package": "io.luma.mobile",
-  "code": 8,
-  "version": "1.7",
-  "sha256": "e52454406c04edbb3c2e7a9689cee3169fdc35438542c026255b2271173df319",
-  "url": "https://gofile.io/d/erAvR0dd"
+  "code": 9,
+  "version": "1.8",
+  "size": 27197245,
+  "sha256": "4873d5cbdd9d6362f44d2e96f74959e2aaeddcbd61c73e7965aebaa81d4f3c3d",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.8",
+  "parts": [
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/83d29ea3d04baa08170eccafc9c3f1e06e1d0bd9/luma/1.8/Luma-1.8-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/83d29ea3d04baa08170eccafc9c3f1e06e1d0bd9/luma/1.8/Luma-1.8-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/83d29ea3d04baa08170eccafc9c3f1e06e1d0bd9/luma/1.8/Luma-1.8-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/83d29ea3d04baa08170eccafc9c3f1e06e1d0bd9/luma/1.8/Luma-1.8-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/83d29ea3d04baa08170eccafc9c3f1e06e1d0bd9/luma/1.8/Luma-1.8-arm64.apk.part05"
+  ],
+  "changes": [
+    "Скачивание обновлений внутри Luma с прогрессом, объёмом данных и отменой.",
+    "Список изменений перед установкой.",
+    "Таймер и счётчики трафика обновляются отдельно от списка серверов.",
+    "Фон приостанавливается при прокрутке и открытии меню импорта."
+  ]
 }
