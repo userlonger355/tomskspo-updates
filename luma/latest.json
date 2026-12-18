@@ -1,20 +1,21 @@
 {
   "package": "io.luma.mobile",
-  "code": 13,
-  "version": "1.12",
-  "size": 27217725,
-  "sha256": "01c5be590cefa2dd0b6572b4e5290be8fa221928e570348935a441f71f1efb89",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/1.12",
+  "code": 14,
+  "version": "0.1",
+  "versionName": "0.1a",
+  "size": 27213629,
+  "sha256": "e3c93df3950bb10e3609a62711aeff4928feb5790ef2defb95f0ed32075e09b2",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.1a",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/d5f51fa9ef16739293ca59327d95781ac3ad6bd3/luma/1.12/Luma-1.12-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/8154f4d66d00fb5b3d403f84793794a032c2aa45/luma/0.1a/Luma-0.1a-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/8154f4d66d00fb5b3d403f84793794a032c2aa45/luma/0.1a/Luma-0.1a-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/8154f4d66d00fb5b3d403f84793794a032c2aa45/luma/0.1a/Luma-0.1a-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/8154f4d66d00fb5b3d403f84793794a032c2aa45/luma/0.1a/Luma-0.1a-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/8154f4d66d00fb5b3d403f84793794a032c2aa45/luma/0.1a/Luma-0.1a-arm64.apk.part05"
   ],
   "changes": [
-    "В уведомлении VPN видны подключённый сервер и пинг. По умолчанию пинг обновляется раз в минуту.",
-    "В настройках пинга можно выбрать интервал от 10 секунд до 5 минут или отключить автопинг.",
-    "На главной рядом с Luma появилась версия. Ползунок «Прозрачность стекла» теперь увеличивает прозрачность при движении вправо."
+    "Luma 0.1a можно установить поверх 1.12.",
+    "Название на главной теперь ближе к логотипу.",
+    "Убрано просвечивание предыдущего экрана через кнопки всплывающих окон."
   ]
 }
