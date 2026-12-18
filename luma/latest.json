@@ -1,21 +1,21 @@
 {
   "package": "io.luma.mobile",
   "version": "0.2",
-  "versionName": "0.2a",
-  "code": 15,
+  "versionName": "0.2b",
+  "code": 16,
   "size": 27238205,
-  "sha256": "a312bbb9f34ce6f40e0df8274c40d578f44847474dff325ffe8b9f0b98f3f11c",
-  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.2a",
+  "sha256": "e957ddfe6e847f94787643c8018dbea039eae291448f088747b826ce86bcdaa7",
+  "url": "https://github.com/userlonger355/tomskspo-updates/tree/main/luma/0.2b",
   "parts": [
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/e3e226a1fa9a03e65a343b05ad5b70e31824cd5b/luma/0.2a/Luma-0.2a-arm64.apk.part01",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/e3e226a1fa9a03e65a343b05ad5b70e31824cd5b/luma/0.2a/Luma-0.2a-arm64.apk.part02",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/e3e226a1fa9a03e65a343b05ad5b70e31824cd5b/luma/0.2a/Luma-0.2a-arm64.apk.part03",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/e3e226a1fa9a03e65a343b05ad5b70e31824cd5b/luma/0.2a/Luma-0.2a-arm64.apk.part04",
-    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/e3e226a1fa9a03e65a343b05ad5b70e31824cd5b/luma/0.2a/Luma-0.2a-arm64.apk.part05"
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part01",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part02",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part03",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part04",
+    "https://raw.githubusercontent.com/userlonger355/tomskspo-updates/1d066dda66c04a16855937d2172e09bb7fd47da0/luma/0.2b/Luma-0.2b-arm64.apk.part05"
   ],
   "changes": [
-    "Новая вкладка «Профиль» на Android 12 и новее. Вход через Telegram по желанию.",
-    "Поиск по @username, витрина подарков и кристаллы за время подключения.",
-    "Видимость вкладки можно изменить в настройках рядом с порядком кнопок."
+    "Вход через Telegram открывается без предварительного запроса статуса.",
+    "При сбое сети поле для кода остаётся доступным. Загрузку профиля можно повторить без нового входа.",
+    "Более точные сообщения об ошибках сети и сервера."
   ]
 }
